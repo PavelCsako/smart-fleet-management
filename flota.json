@@ -1,0 +1,26 @@
+[
+  {
+    "$type": "Electric",
+    "BatteryLevel": 100,
+    "LicensePlate": "B679BIA",
+    "Model": "Tesla 3",
+    "Mileage": 34,
+    "IsAvailable": false
+  },
+  {
+    "$type": "Combustion",
+    "FuelLevel": 100,
+    "LicensePlate": "B679PBC",
+    "Model": "Tesla 3",
+    "Mileage": 120000,
+    "IsAvailable": false
+  },
+  {
+    "$type": "Electric",
+    "BatteryLevel": 100,
+    "LicensePlate": "TM99OPC",
+    "Model": "Dacia Spring",
+    "Mileage": 0,
+    "IsAvailable": false
+  }
+]
